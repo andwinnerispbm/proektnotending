@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduPlatform — Онлайн‑обучение</title>
+  <link rel="stylesheet" href="./styles/main.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app">
+    <!-- Шапка -->
+    <header class="header">
+      <div class="logo">Edu<span>Platform</span></div>
+      <nav class="nav">
+        <a href="#" class="nav-link">Курсы</a>
+        <a href="#" class="nav-link">Мой профиль</a>
+        <a href="#" class="nav-link">Поддержка</a>
+      </nav>
+      <button class="btn btn-primary">Войти</button>
+    </header>
+
+    <!-- Основной контент -->
+    <main class="main">
+      <section class="hero">
+        <h1 class="hero-title">Персонализированное онлайн‑обучение</h1>
+        <p class="hero-subtitle">
+          Изучайте новое в удобном темпе с адаптивной платформой
+        </p>
+        <button class="btn btn-accent">Начать обучение</button>
+      </section>
+
+      <section class="features">
+        <div class="feature-card">
+          <h3 class="feature-title">Адаптивный контент</h3>
+          <p class="feature-text">
+            Материал подстраивается под ваш уровень знаний
+          </p>
+        </div>
+        <div class="feature-card">
+          <h3 class="feature-title">Интерактивные задания</h3>
+          <p class="feature-text">
+            Практикуйтесь в реальном времени с обратной связью
+          </p>
+        </div>
+        <div class="feature-card">
+          <h3 class="feature-title">Аналитика прогресса</h3>
+          <p class="feature-text">
+            Отслеживайте свои достижения в деталях
+          </p>
+        </div>
+      </section>
+
+      <!-- Здесь будет React‑компонент AdaptivePlayer -->
+      <div id="root"></div>
+    </main>
+
+    <!-- Подвал -->
+    <footer class="footer">
+      <p class="footer-text">&copy; 2025 EduPlatform. Все права защищены.</p>
+      <div class="footer-links">
+        <a href="#">О нас</a>
+        <a href="#">Политика конфиденциальности</a>
+        <a href="#">Контакты</a>
+      </div>
+    </footer>
+  </div>
+  <script src="/static/js/bundle.js"></script>
+</body>
+</html>
